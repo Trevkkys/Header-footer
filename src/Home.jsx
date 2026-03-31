@@ -76,8 +76,7 @@ function Home() {
                         <button className="secondary-btn">View Plans</button>
                     </div>
                 </div>
-
-
+                <img className="hero-image" src={myImage} alt="Vitel Wireless" />
             </section>
 
             <div className="products-container">
